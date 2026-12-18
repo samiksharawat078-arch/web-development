@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+}
+
+.page-layout {
+    display: flex;
+}
+
+.sidebar {
+    display: flex;
+    width: 240px;
+    height: 100%;
+    position:fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    background-color: rgb(238, 230, 230);
+    padding: 20px;
+    border-radius: 30px;
+    flex-direction: column;
+    
+}
+
+.boxes ,.status-button {
+    margin-bottom: 20px;
+    background-color: aliceblue;
+    padding: 20px;
+    width: 130px;
+    border: none;
+    border-radius: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    font-weight: 700;
+    text-align: center;
+
+}
+.main-content{
+    flex: 1;
+    padding: 30px;
+    margin-left: 240px;
+   
+}
+
+.add-task {
+    flex: 1;
+    background-color: rgb(182, 218, 219);
+    color: rgb(122, 118, 104);
+    margin: 10px;
+    width: 440px;
+    height: 250px;
+    font-size: 25px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 50px;
+}
+.status-button{
+    color:rgb(236, 184, 233);
+    background-color:beige;
+    width: 150px;
+}
+
+.button{
+    padding: 15px;
+    color: beige;
+    font-size: medium;
+    background-color: rgb(131, 191, 218);
+    border: none;
+    border-radius: 40px;
+    margin: 10px;
+}
+input{
+    padding: 6px;
+    border-radius: 20px;
+    border: none;
+}
+
+.summary{
+    display: flexbox;
+    background-color:rgb(182, 218, 219);
+    color: rgb(122, 118, 104);
+    margin: 10px;
+    width: 440px;
+    height: auto;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.taskCard{
+    background-color: aliceblue;
+    padding: 5px;
+    border: none;
+    border-radius: 20px;
+   
+}
+.delete-btn{
+ margin: 8px;
+ padding: 10px;
+ background-color: rgb(222, 206, 66);
+ border: none;
+ border-radius: 20px;
+}
+
+.task-list{
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    
+}
+
+.completed-task{
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.completed-task .task-title span{
+    text-decoration: line-through;
+}
+
